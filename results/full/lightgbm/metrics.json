@@ -1,0 +1,66 @@
+{
+  "model": "lightgbm",
+  "smoke": false,
+  "test_count": 56694,
+  "accuracy": 0.9128655589656753,
+  "macro_f1": 0.770601140032155,
+  "fit_seconds": 141.06182937510312,
+  "batch_ms_per_review": 0.06399366557123697,
+  "classes": {
+    "0": {
+      "precision": 0.8331424207712868,
+      "recall": 0.8015183053752908,
+      "f1-score": 0.8170244633050424,
+      "support": 8167.0
+    },
+    "1": {
+      "precision": 0.7265437048917401,
+      "recall": 0.42585193889541717,
+      "f1-score": 0.5369684397688547,
+      "support": 4255.0
+    },
+    "2": {
+      "precision": 0.9364089506505837,
+      "recall": 0.9802132273220094,
+      "f1-score": 0.957810517022568,
+      "support": 44272.0
+    },
+    "accuracy": 0.9128655589656753,
+    "macro avg": {
+      "precision": 0.8320316921045369,
+      "recall": 0.7358611571975725,
+      "f1-score": 0.770601140032155,
+      "support": 56694.0
+    },
+    "weighted avg": {
+      "precision": 0.9057821758555773,
+      "recall": 0.9128655589656753,
+      "f1-score": 0.9059446627976838,
+      "support": 56694.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      6546,
+      350,
+      1271
+    ],
+    [
+      767,
+      1812,
+      1676
+    ],
+    [
+      544,
+      332,
+      43396
+    ]
+  ],
+  "vectorizer_fit_seconds": 21.894625375047326,
+  "transform_seconds": 1.7966910840477794,
+  "classifier_fit_seconds": 119.16720400005579,
+  "paper_accuracy": 0.9,
+  "paper_macro_f1": 0.7343,
+  "delta_accuracy": 0.012865558965675317,
+  "delta_macro_f1": 0.03630114003215501
+}

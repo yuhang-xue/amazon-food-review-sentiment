@@ -1,0 +1,75 @@
+{
+  "svm_ms_per_review": 0.03210008408363454,
+  "bert_ms_per_review": 0.6829264029388971,
+  "svm_fit_seconds": 46.83829391701147,
+  "full_test": {
+    "n": 56694,
+    "svm_only": {
+      "accuracy": 0.8941863336508272,
+      "macro_f1": 0.7587994853019303,
+      "negative_precision": 0.7793023255813953,
+      "negative_recall": 0.8206195665483041,
+      "negative_f1": 0.799427446770442,
+      "neutral_f1": 0.5247156372913787,
+      "ms_per_review": 0.03210008408363454
+    },
+    "bert_only": {
+      "accuracy": 0.9403816982396727,
+      "macro_f1": 0.849743085736403,
+      "negative_precision": 0.8858971262979957,
+      "negative_recall": 0.8983714950410188,
+      "negative_f1": 0.8920907046021035,
+      "neutral_f1": 0.6813064318359158,
+      "ms_per_review": 0.6829264029388971
+    },
+    "cascade": {
+      "quantile": 0.1,
+      "threshold": 0.7520700228520759,
+      "svm_keep_rate": 0.6816947119624651,
+      "bert_route_rate": 0.3183052880375349,
+      "ms_per_review": 0.24947916947953777,
+      "accuracy": 0.9410519631707059,
+      "macro_f1": 0.8482776368368965,
+      "negative_precision": 0.8942046855733662,
+      "negative_recall": 0.8879637565813641,
+      "negative_f1": 0.8910732936044725,
+      "neutral_f1": 0.6780016303714917
+    },
+    "speedup_vs_bert": 2.7374085153626844
+  },
+  "dedup_test": {
+    "n": 34777,
+    "svm_only": {
+      "accuracy": 0.874370992322512,
+      "macro_f1": 0.7165020578030824,
+      "negative_precision": 0.7374175306314797,
+      "negative_recall": 0.7830264211369096,
+      "negative_f1": 0.7595379089408796,
+      "neutral_f1": 0.44621920135938825,
+      "ms_per_review": 0.03210008408363454
+    },
+    "bert_only": {
+      "accuracy": 0.9109756448227276,
+      "macro_f1": 0.7772582197412619,
+      "negative_precision": 0.8237248387727184,
+      "negative_recall": 0.8436749399519615,
+      "negative_f1": 0.8335805398991397,
+      "neutral_f1": 0.5333571173742419,
+      "ms_per_review": 0.6829264029388971
+    },
+    "cascade": {
+      "quantile": 0.1,
+      "threshold": 0.7028237270852405,
+      "svm_keep_rate": 0.6790982545935532,
+      "bert_route_rate": 0.3209017454064468,
+      "ms_per_review": 0.251252358770873,
+      "accuracy": 0.9129884693906892,
+      "macro_f1": 0.7745150621328037,
+      "negative_precision": 0.8353486497380088,
+      "negative_recall": 0.8296637309847879,
+      "negative_f1": 0.8324964852379996,
+      "neutral_f1": 0.5256774682584802
+    },
+    "speedup_vs_bert": 2.718089518760239
+  }
+}

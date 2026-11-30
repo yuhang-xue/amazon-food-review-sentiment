@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.venv/
+data/Reviews.csv
+data/reviews.parquet
+data/bert-base-uncased/
+*.zip
+*.pt
+results/smoke/
